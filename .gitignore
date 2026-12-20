@@ -1,0 +1,16 @@
+/dist/
+/build/
+bin/
+obj/
+.vs/
+*.exe
+*.dll
+*.pdb
+*.bak
+*.user
+*.log
+*.zip
+.env*
+prefs.json
+settings.json
+proxy*.txt
