@@ -2,6 +2,24 @@
 
 Windows 桌宠旁的一杯粉色气泡酒。液面表示 ChatGPT / Codex 的 5 小时剩余额度，杯垫表示每周剩余。把鼠标移到酒杯上即可查看百分比和北京时间重置时间。
 
+## 下载安装
+
+**[下载 TipsyWisp v1.0.0 · Windows x64 ZIP](https://github.com/Prince-Ming/TipsyWisp/raw/main/downloads/TipsyWisp-v1.0.0-win-x64.zip)** · Windows 10/11 · .NET Framework 4.8 · 免编译
+
+1. 解压上面的压缩包。里面有酒杯启动器、中文说明和许可文件。
+2. 如果还没有桌宠，请从[原作者发布页](https://github.com/NagasakiS0y0/pukeygoddess-pet/releases/tag/v1.6.1)下载 `pukeygoddess-pet-win-x64-standalone.exe`，和 `TipsyWisp.exe` 放在同一文件夹。
+3. 双击 `TipsyWisp.exe`。已安装兼容桌宠的用户也可以在弹窗中选择自己的桌宠程序。
+
+下载包未签名，不含游戏美术或桌宠本体。配合上游原版运行时沿用原版配色。需要玫瑰粉校色时，请按下方步骤构建。
+
+<details><summary>校验 ZIP 的 SHA-256</summary>
+
+```text
+365E098808B836E43F0532E8C37A83611863872CCA16A807466A9B66CD897900
+```
+
+</details>
+
 ![酒杯、悬浮数字和记分板，使用演示数据](Preview.png)
 
 ## 使用
